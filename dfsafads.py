@@ -1,2 +1,5 @@
-digit = int(input)()
-print(f"квадрат числа {digit} равен {digit * digit}")
+age = int(input())
+if age >= 18:
+    print("доступ разрешен")
+else:
+    print("маловат еще")

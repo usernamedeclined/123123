@@ -1,2 +1,2 @@
-name = input()
-print(f"Привет, {name}!")
+digit = int(input)()
+print(f"квадрат числа {digit} равен {digit * digit}")

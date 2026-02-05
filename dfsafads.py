@@ -1,2 +1,2 @@
-n = int(input())
-print("Да" if n % 3 == 0 else "")
+word = input().lower()
+print("Найдена" if "а" in word else "")

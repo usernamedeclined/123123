@@ -1,2 +1,2 @@
-n = int(input())
-print("Да" if n % 3 == 0 else "")
+for i in range(2, 11, 2):
+    print(i, end=" ")

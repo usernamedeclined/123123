@@ -1,2 +1,2 @@
 n = int(input())
-print("Да" if n % 3 == 0 else "")
+print(f"Результат: {n*10}")

@@ -1,2 +1,2 @@
-n = int(input())
-print("Да" if n % 3 == 0 else "")
+s = input()
+print("Пусто" if not s else "Текст есть")

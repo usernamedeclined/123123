@@ -1,3 +1,2 @@
-login = input()
-if login != "admin":
-    print("Доступ запрещен")
+name, prof = input().split(", ")
+print(f"{name} — это отличный {prof}!")

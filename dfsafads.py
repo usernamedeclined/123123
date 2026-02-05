@@ -1,3 +1,2 @@
-login = input()
-if login != "admin":
-    print("Доступ запрещен")
+a, b = map(int, input().split())
+print(abs(a - b))

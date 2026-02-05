@@ -1,3 +1,2 @@
-login = input()
-if login != "admin":
-    print("Доступ запрещен")
+n = int(input())
+print("Счастливое число!" if n == 7 else "Обычное число")

@@ -1,2 +1,2 @@
-n = int(input())
-print("В диапазоне" if 10 <= n <= 20 else "")
+word = input()
+print("Длинное" if len(word) > 5 else "Короткое")

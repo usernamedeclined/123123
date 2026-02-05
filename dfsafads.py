@@ -1,2 +1,2 @@
-for i in range(1, 11):
-    print(2 * i, end=" ")
+s = float(input())
+print(s * 0.9 if s > 1000 else s)

@@ -1,2 +1,3 @@
-n = int(input())
-print("Да" if n % 3 == 0 else "")
+a, b = map(int, input().split())
+if a > 0 and b > 0:
+    print(a * b)

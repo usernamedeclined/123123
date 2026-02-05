@@ -1,2 +1,4 @@
-word = input().lower()
-print("Найдена" if "а" in word else "")
+while True:
+    s = input()
+    if s == "стоп":
+        break

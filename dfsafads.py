@@ -1,2 +1,5 @@
 n = int(input())
-print("Да" if n % 3 == 0 else "")
+while n >= 0:
+    print(n, end=" ")
+    n -= 1
+print()

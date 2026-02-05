@@ -1,5 +1,2 @@
-day = input().strip().lower()
-if day in ("суббота", "воскресенье"):
-    print("Выходной")
-else:
-    print("Работа")
+n = int(input())
+print("Да" if n % 3 == 0 else "")

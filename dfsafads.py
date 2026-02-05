@@ -1,2 +1,2 @@
-n = int(input())
-print("Да" if n % 3 == 0 else "")
+a, b = map(int, input().split())
+print((a + b) / 2)

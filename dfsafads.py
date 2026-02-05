@@ -1,2 +1,7 @@
-s = float(input())
-print(s * 0.9 if s > 1000 else s)
+mark = int(input())
+if mark == 5:
+    print("Отлично")
+elif mark == 4:
+    print("Хорошо")
+else:
+    print("Старайся")

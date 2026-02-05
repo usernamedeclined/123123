@@ -1,3 +1,3 @@
-login = input()
-if login != "admin":
-    print("Доступ запрещен")
+word = input().lower()
+if word.startswith("а"):
+    print("Начинается на А")

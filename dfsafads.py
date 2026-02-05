@@ -1,2 +1,2 @@
-a, b = map(int, input().split())
-print(f"Сумма {a} и {b} равна {a+b}")
+n = int(input())
+print("В диапазоне" if 10 <= n <= 20 else "")

@@ -1,2 +1,3 @@
-n = int(input())
-print("Да" if n % 3 == 0 else "")
+login = input()
+if login != "admin":
+    print("Доступ запрещен")

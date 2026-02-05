@@ -1,3 +1,2 @@
-login = input()
-if login != "admin":
-    print("Доступ запрещен")
+s = input()
+print(f"{s}{s}")

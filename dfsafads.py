@@ -1,3 +1,3 @@
-login = input()
-if login != "admin":
-    print("Доступ запрещен")
+n = int(input())
+if n % 2 == 0 and n % 5 == 0:
+    print("Подходит")
